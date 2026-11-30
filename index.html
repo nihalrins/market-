@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veranda Pantry — Artisanal Supermarket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Veranda Pantry Home">
+        <span class="brand-mark" aria-hidden="true">VP</span>
+        <span class="brand-text">
+          <strong>Veranda Pantry</strong>
+          <small>Fine Groceries &amp; Daily Essentials</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Categories">
+        <a href="#featured">Featured</a>
+        <a href="#produce">Fresh Produce</a>
+        <a href="#pantry">Pantry Staples</a>
+        <a href="#dairy">Dairy &amp; Bakery</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="search-box" for="pantry-search">
+          <span class="sr-only">Search products</span>
+          <input id="pantry-search" type="search" placeholder="Search spices, cheese, grains..." />
+        </label>
+        <a href="#basket-summary" class="basket-pill" aria-label="Basket with 2 items, total ₹840">
+          Basket · <strong>2</strong> · <span>₹840</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Curated Weekly Harvest · Delivered Across the City</p>
+          <h1 id="hero-heading">Quiet luxury for your everyday kitchen.</h1>
+          <p class="hero-lead">
+            Small-batch grains, single-origin oils, crisp orchard produce, and warm sourdough—sourced directly from trusted growers and priced with complete clarity.
+          </p>
+          <div class="hero-cta">
+            <a href="#featured" class="btn btn-primary">Explore Weekly Edit</a>
+            <a href="#pantry" class="btn btn-ghost">Browse Pantry</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Today's Highlight">
+          <span class="tag-badge">Member Pick</span>
+          <h2>Cold-Pressed Groundnut Oil</h2>
+          <p>First-press wooden ghani extraction, rich nutty aroma, 1 L glass bottle.</p>
+          <div class="price-row">
+            <span class="price-tag" aria-label="Price 420 rupees">₹420</span>
+            <span class="unit-note">₹42 / 100 ml</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-full">Add to Basket</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="featured" class="catalog-section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Handpicked Selection</p>
+            <h2 id="featured-heading">Featured Pantry &amp; Produce</h2>
+          </div>
+          <p class="section-meta">All prices include applicable taxes</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Pantry</span>
+              <span class="price-tag">₹680</span>
+            </div>
+            <h3>Aged Basmati Reserve (5 kg)</h3>
+            <p class="product-desc">Long-grain aromatic harvest aged 18 months for fluffy, separate grains.</p>
+            <div class="product-foot">
+              <span class="unit-note">₹136 / kg</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Fresh Produce</span>
+              <span class="price-tag">₹195</span>
+            </div>
+            <h3>Organic Hass Avocados (Pack of 3)</h3>
+            <p class="product-desc">Creamy texture and rich flavour, picked ripe for toast, salads, and bowls.</p>
+            <div class="product-foot">
+              <span class="unit-note">₹65 / piece</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Dairy &amp; Bakery</span>
+              <span class="price-tag">₹260</span>
+            </div>
+            <h3>Country Hearth Sourdough Loaf</h3>
+            <p class="product-desc">24-hour wild fermentation with a blistered crust and open, tender crumb.</p>
+            <div class="product-foot">
+              <span class="unit-note">650 g loaf</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Pantry</span>
+              <span class="price-tag">₹340</span>
+            </div>
+            <h3>Wild Forest Raw Honey</h3>
+            <p class="product-desc">Unfiltered, unheated blossom honey with deep floral notes and natural pollen.</p>
+            <div class="product-foot">
+              <span class="unit-note">500 g jar</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Dairy &amp; Bakery</span>
+              <span class="price-tag">₹290</span>
+            </div>
+            <h3>Artisanal Cultured Butter</h3>
+            <p class="product-desc">Slow-churned cream with a delicate sea-salt finish for baking and table use.</p>
+            <div class="product-foot">
+              <span class="unit-note">250 g block</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-top">
+              <span class="category-chip">Fresh Produce</span>
+              <span class="price-tag">₹150</span>
+            </div>
+            <h3>Heirloom Cherry Tomatoes</h3>
+            <p class="product-desc">Sweet, sun-ripened clusters ideal for roasting, pasta sauces, or fresh salads.</p>
+            <div class="product-foot">
+              <span class="unit-note">400 g punnet</span>
+              <button type="button" class="btn btn-outline">Add item</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="basket-summary" class="assurance-band" aria-label="Shopping Promise">
+      <div class="container assurance-grid">
+        <div>
+          <h3>Transparent Unit Pricing</h3>
+          <p>Every price tag shows both total cost and unit rate so comparing pack sizes is effortless.</p>
+        </div>
+        <div>
+          <h3>Readable &amp; Responsive</h3>
+          <p>High-contrast typography, generous tap targets, and fluid layouts from compact phones to wide monitors.</p>
+        </div>
+        <div>
+          <h3>Cold-Chain Care</h3>
+          <p>Chilled dairy and fresh greens travel in insulated crates to arrive crisp at your door.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Veranda Pantry · Thoughtful Everyday Groceries</p>
+      <p>Support &amp; Accessibility: <a href="mailto:care@verandapantry.example">care@verandapantry.example</a></p>
+    </div>
+  </footer>
+</body>
+</html>
